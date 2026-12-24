@@ -52,7 +52,8 @@ namespace API_Printing.Controllers
                 SetParameter("Project", Project);
 
                 // Exclude Net Meter and AMI Meter bills
-                report.FilterString = "[TariffType] != 'Net Meter' And [AMIMeter] != 'AMI Meter'";
+                //report.FilterString = "[TariffType] != 'Net Meter' And [AMIMeter] != 'AMI Meter'";
+                report.FilterString = "[TariffType] != 'Net Meter'";
 
                 // Increase SQL command timeout
                 if (report.DataSource is SqlDataSource sqlDataSource)
